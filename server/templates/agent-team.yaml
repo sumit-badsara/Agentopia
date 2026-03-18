@@ -1,0 +1,17 @@
+name: "Agent Team"
+description: "Spawn a team of agents working on related tasks"
+type: team
+variables:
+  - name: project_description
+    label: "Project Description"
+    required: true
+  - name: tasks
+    label: "Tasks (comma-separated)"
+    placeholder: "e.g. API routes, database schema, frontend components"
+    required: true
+prompt: |
+  You are working on: {{project_description}}
+
+  Your specific task is: {{tasks}}
+
+  Coordinate with the overall project goals and implement your assigned task.

@@ -1,0 +1,15 @@
+name: "PR Review & Fix"
+description: "Fetch PR comments, resolve issues, push fixes"
+type: pr
+variables:
+  - name: pr_number
+    label: "PR Number"
+    required: true
+  - name: focus_areas
+    label: "Focus areas"
+    placeholder: "e.g. security, performance"
+    required: false
+prompt: |
+  Review PR #{{pr_number}} and resolve all outstanding comments.
+  {{#if focus_areas}}Pay special attention to: {{focus_areas}}{{/if}}
+  Work through each comment, make the fix, and mark it resolved.

@@ -1,0 +1,5 @@
+name: "Scratch"
+description: "Plain terminal session — no predefined task"
+type: general
+variables: []
+prompt: "You are a helpful coding assistant. Wait for the user to provide instructions."
